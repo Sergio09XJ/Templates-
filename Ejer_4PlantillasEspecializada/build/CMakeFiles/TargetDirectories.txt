@@ -1,0 +1,3 @@
+/Users/sergiodanielaguirreconsuegra/Documents/Documentos - MacbookX9/Programar/C++Intermedio-Avanzado/Templates/Ejer_4PlantillasEspecializada/build/CMakeFiles/ejecutableEspecializacion.dir
+/Users/sergiodanielaguirreconsuegra/Documents/Documentos - MacbookX9/Programar/C++Intermedio-Avanzado/Templates/Ejer_4PlantillasEspecializada/build/CMakeFiles/edit_cache.dir
+/Users/sergiodanielaguirreconsuegra/Documents/Documentos - MacbookX9/Programar/C++Intermedio-Avanzado/Templates/Ejer_4PlantillasEspecializada/build/CMakeFiles/rebuild_cache.dir

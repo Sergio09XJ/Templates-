@@ -1,0 +1,3 @@
+/Users/sergiodanielaguirreconsuegra/Documents/Documentos - MacbookX9/Programar/C++Intermedio-Avanzado/Templates/Ejer_3PlantillaNon_Type/build/CMakeFiles/ejecutableTemplateNonTipe.dir
+/Users/sergiodanielaguirreconsuegra/Documents/Documentos - MacbookX9/Programar/C++Intermedio-Avanzado/Templates/Ejer_3PlantillaNon_Type/build/CMakeFiles/edit_cache.dir
+/Users/sergiodanielaguirreconsuegra/Documents/Documentos - MacbookX9/Programar/C++Intermedio-Avanzado/Templates/Ejer_3PlantillaNon_Type/build/CMakeFiles/rebuild_cache.dir
